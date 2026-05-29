@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #1e1e24;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+h1 {
+  font-weight: 400;
+  font-size: 2rem;
+  color: #a5a5a5;
+  letter-spacing: 1px;
+}
+
+.container {
+  background-color: #000000;
+  width: 320px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.visor {
+  background-color: #000000;
+  padding: 10px 10px 20px 10px;
+  margin-bottom: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  min-height: 110px;
+}
+
+.historico {
+  color: #a5a5a5;
+  font-size: 1.2rem;
+  min-height: 1.6rem;
+  margin: 0 0 5px 0;
+  white-space: nowrap;
+  overflow-x: auto;
+  width: 100%;
+  text-align: right;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.valor-principal {
+  color: #ffffff;
+  font-size: 3rem;
+  white-space: nowrap;
+  overflow-x: auto;
+  width: 100%;
+  text-align: right;
+  line-height: 1;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.container-btn {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  background-color: #333333;
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  height: 60px;
+  width: 60px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn:hover {
+  background-color: #444444;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn-util {
+  background-color: #a5a5a5;
+  color: #000000;
+}
+.btn-util:hover {
+  background-color: #d4d4d4;
+}
+
+.btn-operador {
+  background-color: #ff9f0a;
+  color: #ffffff;
+}
+.btn-operador:hover {
+  background-color: #fca92c;
+}
